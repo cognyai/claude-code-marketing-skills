@@ -24,9 +24,9 @@ git clone https://github.com/cognyai/claude-code-marketing-skills.git
 cp -r claude-code-marketing-skills/skills/* .claude/skills/
 ```
 
-In Cursor, this repository is also a plugin: it installs the skills and adds the
-Cogny MCP server (`https://app.cogny.com/mcp`, OAuth sign-in) in one step. The
-manifest is `.cursor-plugin/plugin.json` and the server is declared in `mcp.json`.
+For Cursor and Claude Code there is also a plugin that adds the Cogny MCP server
+and a starter set of these skills in one step:
+[cognyai/cogny-plugin](https://github.com/cognyai/cogny-plugin).
 
 For Codex, copy them into your Codex skills directory:
 
