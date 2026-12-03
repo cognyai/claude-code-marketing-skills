@@ -3,7 +3,7 @@
 AI marketing skills for Claude Code, Cursor, Windsurf, and other AI coding tools.
 Audit SEO, analyze ads, research competitors, qualify leads — all from your terminal.
 
-**Free skills need no account. Premium skills connect your real data for $9/mo.**
+**Free skills need no account. Premium skills connect your real data: free for 15 MCP calls a month, $9/mo without that limit.**
 
 <p align="center">
   <img src="demo.gif" alt="Claude Code Marketing Skills demo" width="800">
@@ -23,6 +23,10 @@ Or manually copy the skills you want:
 git clone https://github.com/cognyai/claude-code-marketing-skills.git
 cp -r claude-code-marketing-skills/skills/* .claude/skills/
 ```
+
+For Cursor and Claude Code there is also a plugin that adds the Cogny MCP server
+and a starter set of these skills in one step:
+[cognyai/cogny-plugin](https://github.com/cognyai/cogny-plugin).
 
 For Codex, copy them into your Codex skills directory:
 
@@ -163,7 +167,7 @@ The routing rules every skill follows (tool names, plan differences, choosing a 
 
 **Free skills** use `WebFetch` and `WebSearch` to analyze publicly available data. No accounts or API keys needed.
 
-**Premium skills** use [Cogny's MCP gateway](https://cogny.com), which federates 60+ integrations through the Cogny MCP proxy. Your AI runs locally (Claude Code, Cursor, Codex, etc.), and Cogny holds the credentials and serves the data.
+**Premium skills** use [Cogny's MCP gateway](https://cogny.com), which federates 100+ integrations through the Cogny MCP proxy. Your AI runs locally (Claude Code, Cursor, Codex, etc.), and Cogny holds the credentials and serves the data.
 
 ```
 Your Claude Code ──MCP──> Cogny MCP gateway ──> Cogny MCP proxy ──OAuth/Token──> Google Ads / Meta / LinkedIn / TikTok / Reddit / …
